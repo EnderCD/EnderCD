@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation — Dark Matter Studios" width="100%">
+<p align="center">
+<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation — ana kapak" width="49%">
+<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="Without Salvation — The Descent oyun içi menüsü" width="49%">
+</p>
 
 <br>
 
