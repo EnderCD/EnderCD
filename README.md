@@ -1,42 +1,57 @@
 <div align="center">
 
+<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation — Dark Matter Studios" width="100%">
+
+<br>
+
 # DARK MATTER STUDIOS
 
 ### Bağımsız Oyun Geliştirici & Tasarımcı
 
-Atmosferik dünyalar, psikolojik korku ve gerilim odaklı oyun deneyimleri.
+Psikolojik korku. Atmosferik gerilim. Karanlıktan doğan oyun dünyaları.
 
-[🌐 Web sitesi](https://darkmatterstudios.pro/)　·　[🎮 Steam](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[📷 Instagram](https://www.instagram.com/ender.dms/)　·　[💼 LinkedIn](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
+[🌐 WEB SİTESİ](https://darkmatterstudios.pro/)　·　[🎮 STEAM](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[📷 INSTAGRAM](https://www.instagram.com/ender.dms/)　·　[💼 LINKEDIN](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
 
 <br>
 
-![Unity](https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white)
+![Unity](https://img.shields.io/badge/UNITY-111111?style=for-the-badge&logo=unity&logoColor=white)
 ![C Sharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![Indie Game Dev](https://img.shields.io/badge/INDEPENDENT-GAME%20DEV-9A87F5?style=for-the-badge&labelColor=161522)
+![Indie Game Dev](https://img.shields.io/badge/INDEPENDENT_GAME_DEV-ED2945?style=for-the-badge&labelColor=111111)
 
 </div>
 
 ---
 
-## Merhaba, ben Ender 👋
+## 👋 Merhaba, ben Ender
 
 Bağımsız oyun geliştiricisi ve tasarımcıyım. Web tasarımı, siber güvenlik, yapay zekâ ve oyun teknolojileri alanlarında çalışıyorum. **Dark Matter Studios** çatısı altında kendi oyun dünyalarımı tasarlayıp geliştiriyorum.
 
-## Öne çıkan proje
+## 🎮 Şu an geliştirdiğim: Without Salvation
 
-### 👁️ [Without Salvation](https://store.steampowered.com/app/3973710/Without_Salvation/)
+Ölüm ile İblis'in arasında kalan bir karakterin, iki farklı kâbustan sağ çıkmaya çalıştığı psikolojik korku oyunu. **Steam Erken Erişim'de**.
 
-Psikolojik korku ve atmosferik gerilim türlerini bir araya getiren bağımsız bir oyun. Fırtınalı bir gecede başlayan hikâyede, Ölüm ile İblis'in arasında kalan karakter iki farklı kâbustan sağ çıkmaya çalışıyor.
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://darkmatterstudios.pro/assets/ss66.jpg" alt="Without Salvation — The Watcher kamera gözetimi" width="100%">
+<br><strong>THE WATCHER</strong><br>Kamera yayınlarını izle. Anomalileri bul. 06.00'ya kadar dayan.
+</td>
+<td width="50%" align="center">
+<img src="https://darkmatterstudios.pro/assets/lockdown-explore.jpg" alt="Without Salvation — The LockDown labirenti" width="100%">
+<br><strong>THE LOCKDOWN</strong><br>Labirenti keşfet. Jeneratörleri çalıştır. Çıkışa ulaş.
+</td>
+</tr>
+</table>
 
-| **The Watcher** | **The LockDown** |
-|:--|:--|
-| Kamera yayınlarını izle, anomalileri tespit et ve saat 06.00'ya kadar hayatta kal. | Karanlık labirenti keşfet, jeneratörleri çalıştır ve çıkış yolunu bul. |
+<div align="center">
 
-**Steam Erken Erişim'de** · 2 oyun modu · 20 Steam başarımı · 35 dil desteği
+**2 OYUN MODU**　·　**20 STEAM BAŞARIMI**　·　**35 DİL DESTEĞİ**
 
-[Steam'de incele ve oyna →](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[Oyun dünyasını keşfet →](https://darkmatterstudios.pro/)
+[STEAM'DE İNCELE →](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[OYUN DÜNYASINI KEŞFET →](https://darkmatterstudios.pro/)
 
-## Araçlar ve teknolojiler
+</div>
+
+## 🛠️ Araçlar ve teknolojiler
 
 <div align="center">
 
@@ -50,17 +65,27 @@ Psikolojik korku ve atmosferik gerilim türlerini bir araya getiren bağımsız 
 
 </div>
 
-## Vizyon
+## 📊 GitHub istatistikleri
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=EnderCD&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=F45B69&icon_color=F45B69&text_color=E6EDF3&ring_color=F45B69" alt="EnderCD GitHub istatistikleri">
+<img height="170" src="https://streak-stats.demolab.com?user=EnderCD&hide_border=true&background=0D1117&ring=F45B69&fire=FF6B6B&currStreakLabel=F45B69&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="EnderCD katkı serisi">
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=EnderCD&bg_color=0d1117&color=e6edf3&line=ed2945&point=ff6b6b&area=true&hide_border=true" alt="EnderCD GitHub katkı grafiği" width="96%">
+
+</div>
+
+## ✨ Vizyon
 
 Oyunculara yüksek gerilimli, kurallarını çözmeye zorlayan atmosferik deneyimler sunmak ve bağımsız oyun geliştirme alanında özgün projelere imza atmak.
 
-## İletişim
+## 📬 İletişim
 
-- 📧 [darkmatterstudios.dev@gmail.com](mailto:darkmatterstudios.dev@gmail.com)
-- 💬 [Dark Matter Discord topluluğu](https://discord.gg/t9kvxqVrFQ)
-- 📷 [Instagram](https://www.instagram.com/ender.dms/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
+[E-posta](mailto:darkmatterstudios.dev@gmail.com)　·　[Discord topluluğu](https://discord.gg/t9kvxqVrFQ)　·　[Instagram](https://www.instagram.com/ender.dms/)　·　[LinkedIn](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
 
 <div align="center">
-  <sub>© Dark Matter Studios · Karanlıktan yeni dünyalar doğar.</sub>
+<sub>© DARK MATTER STUDIOS · Karanlıktan yeni dünyalar doğar.</sub>
 </div>
