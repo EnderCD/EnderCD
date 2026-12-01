@@ -69,12 +69,11 @@ Bağımsız oyun geliştiricisi ve tasarımcıyım. Web tasarımı, siber güven
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=EnderCD&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=F45B69&icon_color=F45B69&text_color=E6EDF3&ring_color=F45B69" alt="EnderCD GitHub istatistikleri">
-<img height="170" src="https://streak-stats.demolab.com?user=EnderCD&hide_border=true&background=0D1117&ring=F45B69&fire=FF6B6B&currStreakLabel=F45B69&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="EnderCD katkı serisi">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnderCD&theme=github_dark" alt="EnderCD profil özeti ve katkı grafiği" width="96%">
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EnderCD&bg_color=0d1117&color=e6edf3&line=ed2945&point=ff6b6b&area=true&hide_border=true" alt="EnderCD GitHub katkı grafiği" width="96%">
+<img src="https://streak-stats.demolab.com?user=EnderCD&hide_border=true&background=0D1117&ring=F45B69&fire=FF6B6B&currStreakLabel=F45B69&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="EnderCD katkı serisi" width="96%">
 
 </div>
 
