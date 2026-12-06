@@ -2,18 +2,18 @@
 
 # Dark Matter Studios <sub>· EnderCD</sub>
 
-**Bağımsız oyun geliştiricisi · Unity & C#**
+**Independent game developer · Unity & C#**
 
-Oyuncunun gördüğünden şüphe ettiği, sesin ve ışığın hikâyeyi anlattığı korku oyunları yapıyorum.
+I make horror games where players question what they see, and sound and lighting tell the story.
 
-<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/dark-matter-signal.gif" alt="Dark Matter Studios: bağımsız oyun geliştirme ve kızıl radar animasyonu" width="100%">
+<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/dark-matter-signal.gif" alt="Dark Matter Studios: independent game development and a crimson radar animation" width="100%">
 
 <p>
   <a href="https://store.steampowered.com/app/3973710/Without_Salvation/"><img src="https://img.shields.io/badge/STEAM-WITHOUT_SALVATION-8B1E2D?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=171419" alt="Without Salvation Steam sayfası"></a>
-  <a href="https://darkmatterstudios.pro/"><img src="https://img.shields.io/badge/STÜDYO-DARK_MATTER-302631?style=for-the-badge&amp;labelColor=171419" alt="Dark Matter Studios web sitesi"></a>
+  <a href="https://darkmatterstudios.pro/"><img src="https://img.shields.io/badge/STUDIO-DARK_MATTER-302631?style=for-the-badge&amp;labelColor=171419" alt="Dark Matter Studios website"></a>
 </p>
 
-[Oyunlar](#oyunlar) · [Geliştirme](#geliştirme) · [Açık kaynak](#açık-kaynak) · [GitHub etkinliği](#github-etkinliği)
+[Games](#oyunlar) · [Development](#development) · [Open Source](#open-source) · [GitHub Activity](#github-activity)
 
 </div>
 
@@ -62,29 +62,29 @@ Tarayıcıda çalışan, kodlama mantığını oyunla öğreten bir PWA projesi.
 
 [Kaynak kodu](https://github.com/EnderCD/gece-protokolu)
 
-## Geliştirme
+## Development
 
-| Alan | Üzerinde çalıştığım konular |
+| Area | What I work on |
 | :--- | :--- |
-| **Oynanış** | Unity ve C# ile kamera sistemleri, anomali akışları ve görev mekanikleri |
-| **Atmosfer** | Blender ile 3D sahne ve varlık üretimi; ışık, ses ve görsel efektlerle gerilim tasarımı |
-| **Performans** | Sahne optimizasyonu, kare süreleri ve grafik ayarlarının test edilmesi |
-| **Web ve araçlar** | Python yardımcı araçları, HTML/CSS/JavaScript ve çevrimdışı PWA’lar |
+| **Gameplay** | Gameplay systems and quest mechanics in Unity and C# |
+| **Atmosphere** | 3D scenes and assets in Blender; building tension with lighting, audio, and visual effects |
+| **Performance** | Scene optimization, frame-time analysis, and graphics settings testing |
+| **Web and tools** | Developer utilities, HTML/CSS/JavaScript, and offline-capable PWAs |
 
-## Açık kaynak
+## Open Source
 
-Oyun geliştirme araçlarındaki küçük ama gerçek hatalara, yeniden üretilebilir testlerle katkı veriyorum.
+I contribute fixes to game development tools and back them up with reproducible tests.
 
-- **[Ink #985](https://github.com/inkle/ink/pull/985):** Oyun anlatısı derleyicisindeki bir çökme için düzeltme ve regresyon testi.
-- **[TMP Glyph Audit #19](https://github.com/RizgarOzan/tmp-glyph-audit/pull/19):** Eksik glif raporlarını daha okunur yapan Unicode aralık gösterimi.
+- **[Ink #985](https://github.com/inkle/ink/pull/985):** A crash fix and regression test for an interactive narrative compiler.
+- **[TMP Glyph Audit #19](https://github.com/RizgarOzan/tmp-glyph-audit/pull/19):** Unicode range notation that makes missing-glyph reports easier to read.
 
-## GitHub etkinliği
+## GitHub Activity
 
-<img src="github-activity.png" width="100%" alt="GitHub Public Events özeti: 4 açık depo, 9 push olayı, 4 pull request olayı, 4 aktif gün. İzometrik grafik, Gece Protokolü dil dağılımı ve açık etkinlik serileri: güncel 1 gün, en uzun 3 gün.">
+<img src="github-activity.png" width="100%" alt="GitHub public activity snapshot with an isometric chart, public-repository languages, and activity streaks">
 
-<sub>6 Aralık 2026 anlık görüntüsü. Yalnızca GitHub’ın açık olay akışı ve herkese açık depo istatistikleri kullanıldı; özel depo etkinliği ve tahmini sayılar dahil değil. Seriler, UTC günlerinde görünen açık olaylardan hesaplanır.</sub>
+<sub>Snapshot from December 6, 2026. Uses public GitHub events and public repository statistics only; private activity and estimates are excluded. Streaks are calculated from public events by UTC date.</sub>
 
-## Stüdyo
+## Studio
 
 [Dark Matter Studios](https://darkmatterstudios.pro/) · [Without Salvation on Steam](https://store.steampowered.com/app/3973710/Without_Salvation/)
 
