@@ -6,8 +6,7 @@
 
 Oyuncunun gördüğünden şüphe ettiği, sesin ve ışığın hikâyeyi anlattığı korku oyunları yapıyorum.
 
-<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation ana kapağı" width="49%">
-<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="The Descent: yeraltı araştırma tesisinin oyun menüsü" width="49%">
+<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/dark-matter-signal.gif" alt="Dark Matter Studios: Ender, bağımsız oyun geliştiricisi; kızıl radar animasyonu" width="100%">
 
 <p>
   <a href="https://store.steampowered.com/app/3973710/Without_Salvation/"><img src="https://img.shields.io/badge/STEAM-WITHOUT_SALVATION-8B1E2D?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=171419" alt="Without Salvation Steam sayfası"></a>
@@ -41,8 +40,21 @@ Bir gözetim odasında kameraların gösterdiğine güvenmek zorundasın. Bir la
   </tr>
 </table>
 
-> **Geliştirme aşamasında · The Descent**  
-> Adrian Hale, terk edilmiş görünen bir araştırma tesisine giriyor. Bu bölümde korku, laboratuvarın derinliklerine indikçe ortaya çıkıyor.
+### 03 · The Descent
+
+<table>
+  <tr>
+    <td width="56%" valign="middle">
+      <img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="The Descent oyun menüsü ve yeraltı araştırma tesisi" width="100%">
+    </td>
+    <td valign="middle">
+      <strong>THE DESCENT</strong><br>
+      <em>Geliştirme aşamasında · Tek oyunculu</em>
+      <br><br>
+      Adrian Hale olarak gizli bir araştırma tesisine gir. Bunkerin katları aşağıya indikçe, deneylerin ardında ne olduğunu keşfet.
+    </td>
+  </tr>
+</table>
 
 ### Gece Protokolü / Robox
 
