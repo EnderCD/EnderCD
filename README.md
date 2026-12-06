@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ender Çağlar <sub>· Dark Matter Studios</sub>
+# Ender <sub>· Dark Matter Studios</sub>
 
 **Bağımsız oyun geliştiricisi · Unity & C#**
 
