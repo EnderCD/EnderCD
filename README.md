@@ -9,33 +9,33 @@ I make horror games where players question what they see, and sound and lighting
 <img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/dark-matter-signal.gif" alt="Dark Matter Studios: independent game development and a crimson radar animation" width="100%">
 
 <p>
-  <a href="https://store.steampowered.com/app/3973710/Without_Salvation/"><img src="https://img.shields.io/badge/STEAM-WITHOUT_SALVATION-8B1E2D?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=171419" alt="Without Salvation Steam sayfası"></a>
+  <a href="https://store.steampowered.com/app/3973710/Without_Salvation/"><img src="https://img.shields.io/badge/STEAM-WITHOUT_SALVATION-8B1E2D?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=171419" alt="Without Salvation on Steam"></a>
   <a href="https://darkmatterstudios.pro/"><img src="https://img.shields.io/badge/STUDIO-DARK_MATTER-302631?style=for-the-badge&amp;labelColor=171419" alt="Dark Matter Studios website"></a>
 </p>
 
-[Games](#oyunlar) · [Development](#development) · [Open Source](#open-source) · [GitHub Activity](#github-activity)
+[Games](#games) · [Development](#development) · [Open Source](#open-source) · [GitHub Activity](#github-activity)
 
 </div>
 
-## Oyunlar
+## Games
 
 ### Without Salvation
 
-**Psikolojik korku · Steam Erken Erişim**
+**Psychological horror · Steam Early Access**
 
-Bir gözetim odasında kameraların gösterdiğine güvenmek zorundasın. Bir labirentte ise ışıkları geri getirmek, çıkışa ulaşmanın ilk adımı.
+In a surveillance room, you have to trust what the cameras show you. In a maze, restoring the lights is the first step toward finding a way out.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://darkmatterstudios.pro/assets/ss66.jpg" alt="The Watcher kamera yayınında kızıl ışıklı koridor" width="100%">
+      <img src="https://darkmatterstudios.pro/assets/ss66.jpg" alt="Red-lit corridor on a camera feed in The Watcher" width="100%">
       <br><strong>01 · The Watcher</strong>
-      <br>Sekiz kamera yayınını izle, anomalileri bildir ve 06.00’ya kadar dayan.
+      <br>Watch eight camera feeds, report anomalies, and survive until 6:00 a.m.
     </td>
     <td width="50%" valign="top">
-      <img src="https://darkmatterstudios.pro/assets/lockdown-explore.jpg" alt="The Lockdown oyununda karanlık labirent" width="100%">
+      <img src="https://darkmatterstudios.pro/assets/lockdown-explore.jpg" alt="A dark maze in The Lockdown" width="100%">
       <br><strong>02 · The Lockdown</strong>
-      <br>Labirenti keşfet, üç jeneratörü çalıştır ve çıkışı bul.
+      <br>Explore the maze, start three generators, and find the exit.
     </td>
   </tr>
 </table>
@@ -45,22 +45,22 @@ Bir gözetim odasında kameraların gösterdiğine güvenmek zorundasın. Bir la
 <table>
   <tr>
     <td width="56%" valign="middle">
-      <img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="The Descent oyun menüsü ve yeraltı araştırma tesisi" width="100%">
+      <img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="The Descent menu and underground research facility" width="100%">
     </td>
     <td valign="middle">
       <strong>THE DESCENT</strong><br>
-      <em>Geliştirme aşamasında · Tek oyunculu</em>
+      <em>In development · Single-player</em>
       <br><br>
-      Adrian Hale olarak gizli bir araştırma tesisine gir. Bunkerin katları aşağıya indikçe, deneylerin ardında ne olduğunu keşfet.
+      Enter a secret research facility as Adrian Hale. Descend through the bunker and discover what lies behind the experiments.
     </td>
   </tr>
 </table>
 
 ### Gece Protokolü / Robox
 
-Tarayıcıda çalışan, kodlama mantığını oyunla öğreten bir PWA projesi. Robox’ta oyuncu, sürükle-bırak `if`, `else` ve `for` bloklarıyla eksik parçalarını arayan bir robotu yönlendiriyor.
+A browser-based PWA that teaches programming logic through play. In Robox, players use drag-and-drop `if`, `else`, and `for` blocks to guide a robot searching for its missing parts.
 
-[Kaynak kodu](https://github.com/EnderCD/gece-protokolu)
+[Source code](https://github.com/EnderCD/gece-protokolu)
 
 ## Development
 
