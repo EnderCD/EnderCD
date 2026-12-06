@@ -1,93 +1,81 @@
 <div align="center">
 
-<p align="center">
-<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation — ana kapak" width="49%">
-<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="Without Salvation — The Descent oyun içi menüsü" width="49%">
+# Ender Çağlar <sub>· Dark Matter Studios</sub>
+
+**Bağımsız oyun geliştiricisi · Unity & C#**
+
+Oyuncunun gördüğünden şüphe ettiği, sesin ve ışığın hikâyeyi anlattığı korku oyunları yapıyorum.
+
+<img src="https://darkmatterstudios.pro/assets/cover.jpg" alt="Without Salvation ana kapağı" width="49%">
+<img src="https://raw.githubusercontent.com/EnderCD/EnderCD/main/assets/the-descent.png" alt="The Descent: yeraltı araştırma tesisinin oyun menüsü" width="49%">
+
+<p>
+  <a href="https://store.steampowered.com/app/3973710/Without_Salvation/"><img src="https://img.shields.io/badge/STEAM-WITHOUT_SALVATION-8B1E2D?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=171419" alt="Without Salvation Steam sayfası"></a>
+  <a href="https://darkmatterstudios.pro/"><img src="https://img.shields.io/badge/STÜDYO-DARK_MATTER-302631?style=for-the-badge&amp;labelColor=171419" alt="Dark Matter Studios web sitesi"></a>
 </p>
 
-<br>
-
-# DARK MATTER STUDIOS
-
-### Bağımsız Oyun Geliştirici & Tasarımcı
-
-Psikolojik korku. Atmosferik gerilim. Karanlıktan doğan oyun dünyaları.
-
-[🌐 WEB SİTESİ](https://darkmatterstudios.pro/)　·　[🎮 STEAM](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[📷 INSTAGRAM](https://www.instagram.com/ender.dms/)　·　[💼 LINKEDIN](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
-
-<br>
-
-![Unity](https://img.shields.io/badge/UNITY-111111?style=for-the-badge&logo=unity&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
-![Indie Game Dev](https://img.shields.io/badge/INDEPENDENT_GAME_DEV-ED2945?style=for-the-badge&labelColor=111111)
+[Oyunlar](#oyunlar) · [Geliştirme](#geliştirme) · [Açık kaynak](#açık-kaynak) · [İletişim](#iletişim)
 
 </div>
 
----
+## Oyunlar
 
-## 👋 Merhaba, ben Ender
+### Without Salvation
 
-Bağımsız oyun geliştiricisi ve tasarımcıyım. Web tasarımı, siber güvenlik, yapay zekâ ve oyun teknolojileri alanlarında çalışıyorum. **Dark Matter Studios** çatısı altında kendi oyun dünyalarımı tasarlayıp geliştiriyorum.
+**Psikolojik korku · Steam Erken Erişim**
 
-## 🎮 Şu an geliştirdiğim: Without Salvation
-
-Ölüm ile İblis'in arasında kalan bir karakterin, iki farklı kâbustan sağ çıkmaya çalıştığı psikolojik korku oyunu. **Steam Erken Erişim'de**.
+Bir gözetim odasında kameraların gösterdiğine güvenmek zorundasın. Bir labirentte ise ışıkları geri getirmek, çıkışa ulaşmanın ilk adımı.
 
 <table>
-<tr>
-<td width="50%" align="center">
-<img src="https://darkmatterstudios.pro/assets/ss66.jpg" alt="Without Salvation — The Watcher kamera gözetimi" width="100%">
-<br><strong>THE WATCHER</strong><br>Kamera yayınlarını izle. Anomalileri bul. 06.00'ya kadar dayan.
-</td>
-<td width="50%" align="center">
-<img src="https://darkmatterstudios.pro/assets/lockdown-explore.jpg" alt="Without Salvation — The LockDown labirenti" width="100%">
-<br><strong>THE LOCKDOWN</strong><br>Labirenti keşfet. Jeneratörleri çalıştır. Çıkışa ulaş.
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="https://darkmatterstudios.pro/assets/ss66.jpg" alt="The Watcher kamera yayınında kızıl ışıklı koridor" width="100%">
+      <br><strong>01 · The Watcher</strong>
+      <br>Sekiz kamera yayınını izle, anomalileri bildir ve 06.00’ya kadar dayan.
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://darkmatterstudios.pro/assets/lockdown-explore.jpg" alt="The Lockdown oyununda karanlık labirent" width="100%">
+      <br><strong>02 · The Lockdown</strong>
+      <br>Labirenti keşfet, üç jeneratörü çalıştır ve çıkışı bul.
+    </td>
+  </tr>
 </table>
 
-<div align="center">
+> **Geliştirme aşamasında · The Descent**  
+> Adrian Hale, terk edilmiş görünen bir araştırma tesisine giriyor. Bu bölümde korku, laboratuvarın derinliklerine indikçe ortaya çıkıyor.
 
-**2 OYUN MODU**　·　**20 STEAM BAŞARIMI**　·　**35 DİL DESTEĞİ**
+### Gece Protokolü / Robox
 
-[STEAM'DE İNCELE →](https://store.steampowered.com/app/3973710/Without_Salvation/)　·　[OYUN DÜNYASINI KEŞFET →](https://darkmatterstudios.pro/)
+Tarayıcıda çalışan, kodlama mantığını oyunla öğreten bir PWA projesi. Robox’ta oyuncu, sürükle-bırak `if`, `else` ve `for` bloklarıyla eksik parçalarını arayan bir robotu yönlendiriyor.
 
-</div>
+[Kaynak kodu](https://github.com/EnderCD/gece-protokolu)
 
-## 🛠️ Araçlar ve teknolojiler
+## Geliştirme
 
-<div align="center">
+| Alan | Üzerinde çalıştığım konular |
+| :--- | :--- |
+| **Oynanış** | Unity ve C# ile kamera sistemleri, anomali akışları ve görev mekanikleri |
+| **Atmosfer** | Blender ile 3D sahne ve varlık üretimi; ışık, ses ve görsel efektlerle gerilim tasarımı |
+| **Performans** | Sahne optimizasyonu, kare süreleri ve grafik ayarlarının test edilmesi |
+| **Web ve araçlar** | Python yardımcı araçları, HTML/CSS/JavaScript ve çevrimdışı PWA’lar |
 
-![Unity](https://img.shields.io/badge/Unity-111111?style=flat-square&logo=unity&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=161522)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+## Açık kaynak
 
-</div>
+Oyun geliştirme araçlarındaki küçük ama gerçek hatalara, yeniden üretilebilir testlerle katkı veriyorum.
 
-## 📊 GitHub istatistikleri
+- **[Ink #985](https://github.com/inkle/ink/pull/985):** Oyun anlatısı derleyicisindeki bir çökme için düzeltme ve regresyon testi.
+- **[TMP Glyph Audit #19](https://github.com/RizgarOzan/tmp-glyph-audit/pull/19):** Eksik glif raporlarını daha okunur yapan Unicode aralık gösterimi.
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnderCD&theme=github_dark" alt="EnderCD profil özeti ve katkı grafiği" width="96%">
-
+<details>
+<summary>GitHub etkinliği</summary>
 <br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EnderCD&amp;theme=github_dark" alt="EnderCD GitHub katkı grafiği" width="100%">
+</details>
 
-<img src="https://streak-stats.demolab.com?user=EnderCD&hide_border=true&background=0D1117&ring=F45B69&fire=FF6B6B&currStreakLabel=F45B69&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="EnderCD katkı serisi" width="96%">
+## İletişim
 
-</div>
+Oyun, açık kaynak veya yaratıcı işbirliği hakkında konuşmak için:
 
-## ✨ Vizyon
+[E-posta](mailto:darkmatterstudios.dev@gmail.com) · [Discord](https://discord.gg/t9kvxqVrFQ) · [Instagram](https://www.instagram.com/ender.dms/) · [LinkedIn](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
 
-Oyunculara yüksek gerilimli, kurallarını çözmeye zorlayan atmosferik deneyimler sunmak ve bağımsız oyun geliştirme alanında özgün projelere imza atmak.
-
-## 📬 İletişim
-
-[E-posta](mailto:darkmatterstudios.dev@gmail.com)　·　[Discord topluluğu](https://discord.gg/t9kvxqVrFQ)　·　[Instagram](https://www.instagram.com/ender.dms/)　·　[LinkedIn](https://www.linkedin.com/in/ender-%C3%A7a%C4%9Flar/)
-
-<div align="center">
-<sub>© DARK MATTER STUDIOS · Karanlıktan yeni dünyalar doğar.</sub>
-</div>
+<sub>Independent horror game developer · Dark Matter Studios · Türkiye</sub>
