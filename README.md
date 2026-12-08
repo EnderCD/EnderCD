@@ -73,16 +73,28 @@ A browser-based PWA that teaches programming logic through play. In Robox, playe
 
 ## Open Source
 
-I contribute fixes to game development tools and back them up with reproducible tests.
+Game development utilities for inspecting builds, reproducing mismatches, and catching regressions before release.
 
-- **[Ink #985](https://github.com/inkle/ink/pull/985):** A crash fix and regression test for an interactive narrative compiler.
-- **[TMP Glyph Audit #19](https://github.com/RizgarOzan/tmp-glyph-audit/pull/19):** Unicode range notation that makes missing-glyph reports easier to read.
+### Featured tools
+
+| Tool | What it helps you check |
+| :--- | :--- |
+| [Frame Pacing Gate](https://github.com/EnderCD/frame-pacing-gate/releases/tag/v1.0.0) | Flag frame-time spikes against a performance budget. |
+| [Replay Trace Diff](https://github.com/EnderCD/replay-trace-diff/releases/tag/v1.0.0) | Find where two gameplay traces first diverge. |
+| [Bundle Patch Budget](https://github.com/EnderCD/bundle-patch-budget/releases/tag/v1.0.0) | Estimate patch download sizes and enforce a budget in CI. |
+
+### Selected upstream contributions
+
+- **Merged:** [TMP Glyph Audit #19](https://github.com/RizgarOzan/tmp-glyph-audit/pull/19) groups consecutive missing Unicode code points into readable ranges.
+- [Ursina #859](https://github.com/pokepetter/ursina/pull/859) fixes rebinding for enum-based input keys.
+- [Arcade #3010](https://github.com/pythonarcade/arcade/pull/3010) documents custom sprite collision shapes.
+- [Ink #985](https://github.com/inkle/ink/pull/985) adds a compiler crash fix and regression test.
 
 ## GitHub Activity
 
-<img src="github-activity.png" width="100%" alt="GitHub public activity snapshot with an isometric chart, public-repository languages, and activity streaks">
+<img src="github-activity.png" width="100%" alt="Isometric 30-day public GitHub activity calendar, with a language donut and a breakdown of event types">
 
-<sub>The snapshot date appears in the panel. Uses GitHub public events from the last 30 UTC days and language statistics from 15 public tools. Private activity is excluded; the public event feed can be delayed.</sub>
+<sub>Uses the public event feed, not the all-time GitHub contribution count. Dates and streaks are calculated in UTC. Language percentages measure source bytes across 15 public tools. Private activity is excluded.</sub>
 
 ## Studio
 
