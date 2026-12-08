@@ -82,7 +82,7 @@ I contribute fixes to game development tools and back them up with reproducible 
 
 <img src="github-activity.png" width="100%" alt="GitHub public activity snapshot with an isometric chart, public-repository languages, and activity streaks">
 
-<sub>Snapshot from December 6, 2026. Uses public GitHub events and public repository statistics only; private activity and estimates are excluded. Streaks are calculated from public events by UTC date.</sub>
+<sub>The snapshot date appears in the panel. Uses GitHub public events from the last 30 UTC days and language statistics from 15 public tools. Private activity is excluded; the public event feed can be delayed.</sub>
 
 ## Studio
 
